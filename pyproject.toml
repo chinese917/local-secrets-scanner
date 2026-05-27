@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-secrets-scanner-plus"
+version = "0.1.0"
+description = "A practical secrets scanner for local folders and GitHub repositories."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "rich>=13.7.0",
+  "typer>=0.12.0",
+]
+authors = [
+  { name = "Your Name" }
+]
+license = { text = "MIT" }
+
+[project.scripts]
+secret-scan = "secret_scanner.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
